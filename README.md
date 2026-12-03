@@ -1,5 +1,7 @@
 # moq-vaapi
 
+Development moved to [kodecs-vaapi](https://github.com/moq-dev/kodecs/tree/main/kodecs-vaapi). See its [migration notes](https://github.com/moq-dev/kodecs/blob/main/kodecs-vaapi/MIGRATE.md) for the crate rename and encoder configuration.
+
 > **⚠️ AI GENERATED.** This crate was written by an AI agent (Claude), using the
 > repositories below as references. How closely individual files track upstream
 > varies, so treat the whole thing as derived work and review before relying on
